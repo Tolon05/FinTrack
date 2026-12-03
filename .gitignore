@@ -1,0 +1,57 @@
+#.gradle/
+#build/
+#.idea/
+#*.iml
+#local.properties
+#*.jks
+#*.keystore
+#.DS_Store
+
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+.navigation/
+captures/
+
+# Kotlin
+.kotlin/
+out/
+
+# Android build files
+*.apk
+*.aab
+*.dex
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
